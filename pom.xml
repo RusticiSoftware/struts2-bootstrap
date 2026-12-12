@@ -73,7 +73,7 @@
 
         <tlib.version>2.3</tlib.version>
         <!-- dependencies -->
-        <struts2.version>2.5.16</struts2.version>
+        <struts2.version>7.5.0</struts2.version>
         <log4j2.version>2.11.0</log4j2.version>
         <freemarker.version>2.3.26-incubating</freemarker.version>
         <commons-io.version>2.5</commons-io.version>
